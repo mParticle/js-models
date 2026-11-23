@@ -4,11 +4,22 @@
 
 # mParticle JS Models
 
-A collection of TypeScript/JavaScript models for mParticle services.
+A collection of TypeScript/JavaScript models for mParticle services, managed as a [Lerna](https://lerna.js.org/) monorepo. Each package is versioned and published to npm on its own.
 
-# Publish process
+## Packages
 
-Run `npm run pub` locally to initite npm publish
+| Package | Path | Description |
+| --- | --- | --- |
+| [`@mparticle/event-models`](https://www.npmjs.com/package/@mparticle/event-models) | [packages/events](packages/events) | Event interfaces for mParticle services |
+| [`@mparticle/data-planning-models`](https://www.npmjs.com/package/@mparticle/data-planning-models) | [packages/data-planning](packages/data-planning) | Data Planning interfaces for mParticle services |
+| [`@mparticle/model-translation`](https://www.npmjs.com/package/@mparticle/model-translation) | [packages/model-translation](packages/model-translation) | Tools for converting events into Data Transfer Objects |
+| [`@mparticle/mp-config-json-schema`](https://www.npmjs.com/package/@mparticle/mp-config-json-schema) | [packages/mp-config-schema](packages/mp-config-schema) | JSON Schema for validating an `mp.config.json` file |
+
+See each package's README for usage.
+
+## Publish process
+
+Run `npm run pub` locally to start an npm publish. It runs `lerna publish`, which publishes each changed package at its own version.
 
 ## License
 
