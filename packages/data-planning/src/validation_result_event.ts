@@ -6,7 +6,8 @@ export enum ValidationResultEventEventTypeEnum {
     ValidationResult = 'validation_result',
 }
 
-export type ValidationResultEventEventType = ValidationResultEventEventTypeEnum.ValidationResult;
+export type ValidationResultEventEventType =
+    ValidationResultEventEventTypeEnum.ValidationResult;
 
 export interface ValidationResultEventData {
     match?: DataPlanMatch;

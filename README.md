@@ -1,10 +1,8 @@
 <img src="https://static.mparticle.com/sdk/mp_logo_black.svg" width="280"><br>
 
-[![lerna](https://img.shields.io/badge/maintained%20with-lerna-cc00ff.svg)](https://lerna.js.org/)
-
 # mParticle JS Models
 
-A collection of TypeScript/JavaScript models for mParticle services, managed as a [Lerna](https://lerna.js.org/) monorepo. Each package is versioned and published to npm on its own.
+A collection of TypeScript/JavaScript models for mParticle services, managed as an [npm workspaces](https://docs.npmjs.com/cli/using-npm/workspaces) monorepo. Each package is versioned and published to npm on its own.
 
 ## Packages
 
@@ -19,7 +17,7 @@ See each package's README for usage.
 
 ## Publish process
 
-Run `npm run pub` locally to start an npm publish. It runs `lerna publish`, which publishes each changed package at its own version.
+Run `npm run pub -- <package-dir>=<bump> …` locally to publish; it replaces `lerna publish` and publishes each named package at its own version.
 
 ## License
 

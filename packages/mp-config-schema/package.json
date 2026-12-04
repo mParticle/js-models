@@ -23,14 +23,13 @@
     },
     "license": "Apache-2.0",
     "devDependencies": {
-        "@types/jest": "^24.0.23",
-        "gts": "^1.1.2",
-        "jest": "^24.9.0",
-        "pre-commit": "^1.2.2",
-        "prettier": "^1.19.1",
-        "ts-jest": "^24.1.0",
-        "tslint": "^5.20.1",
-        "typescript": "^3.7.3"
+        "@types/jest": "^30.0.0",
+        "gts": "^7.0.0",
+        "jest": "^30.5.2",
+        "pre-commit": "^2.0.0",
+        "prettier": "^3.6.2",
+        "ts-jest": "^29.4.15",
+        "typescript": "^5.9.3"
     },
     "publishConfig": {
         "access": "public"

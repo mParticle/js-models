@@ -9,32 +9,41 @@
         "type": "git",
         "url": "https://github.com/mparticle/js-models/"
     },
+    "workspaces": [
+        "packages/events",
+        "packages/data-planning",
+        "packages/model-translation",
+        "packages/mp-config-schema"
+    ],
     "scripts": {
-        "bootstrap": "lerna bootstrap --hoist",
-        "clean": "lerna run clean",
-        "build": "lerna run build",
-        "lint": "lerna run lint",
-        "test": "lerna run test",
-        "pub": "lerna publish"
+        "bootstrap": "npm ci",
+        "clean": "npm run clean --workspaces --if-present",
+        "build": "npm run build --workspaces --if-present",
+        "lint": "npm run lint --workspaces --if-present && gts check \"scripts/**/*.js\"",
+        "test": "npm run test --workspaces --if-present",
+        "pub": "node scripts/publish.js"
     },
     "pre-commit": [
         "lint",
-        "bootstrap",
         "build",
         "test"
     ],
     "private": true,
     "devDependencies": {
         "@types/faker": "^4.1.8",
-        "@types/jest": "^24.0.23",
-        "gts": "^1.1.2",
+        "@types/jest": "^30.0.0",
+        "@types/node": "22.20.7",
         "faker": "^4.1.0",
-        "jest": "^24.9.0",
-        "lerna": "^3.19.0",
-        "pre-commit": "^1.2.2",
-        "prettier": "^1.19.1",
-        "ts-jest": "^24.1.0",
-        "tslint": "^5.20.1",
-        "typescript": "^3.7.3"
+        "gts": "^7.0.0",
+        "jest": "^30.5.2",
+        "pre-commit": "^2.0.0",
+        "prettier": "^3.6.2",
+        "ts-jest": "^29.4.15",
+        "typescript": "^5.9.3"
+    },
+    "overrides": {
+        "external-editor": {
+            "tmp": "0.2.7"
+        }
     }
 }

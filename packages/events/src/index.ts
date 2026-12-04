@@ -59,7 +59,8 @@ export enum ApplicationStateTransitionEventEventTypeEnum {
     applicationStateTransition = 'application_state_transition',
 }
 
-export type ApplicationStateTransitionEventEventType = ApplicationStateTransitionEventEventTypeEnum.applicationStateTransition;
+export type ApplicationStateTransitionEventEventType =
+    ApplicationStateTransitionEventEventTypeEnum.applicationStateTransition;
 
 export interface ApplicationStateTransitionEventData extends CommonEventData {
     successfully_closed?: boolean;
@@ -255,11 +256,7 @@ export interface CommonEventData {
     custom_attributes?: { [key: string]: string };
     custom_flags?: {
         [key: string]:
-            | number
-            | string
-            | boolean
-            | unknown[]
-            | Record<string, unknown>;
+            number | string | boolean | unknown[] | Record<string, unknown>;
     };
     location?: GeoLocation;
     device_current_state?: DeviceCurrentState;
@@ -294,7 +291,8 @@ export enum CrashReportEventEventTypeEnum {
     crashReport = 'crash_report',
 }
 
-export type CrashReportEventEventType = CrashReportEventEventTypeEnum.crashReport;
+export type CrashReportEventEventType =
+    CrashReportEventEventTypeEnum.crashReport;
 
 export interface CrashReportEventData extends CommonEventData {
     breadcrumbs?: string[];
@@ -635,7 +633,8 @@ export enum NetworkPerformanceEventEventTypeEnum {
     networkPerformance = 'network_performance',
 }
 
-export type NetworkPerformanceEventEventType = NetworkPerformanceEventEventTypeEnum.networkPerformance;
+export type NetworkPerformanceEventEventType =
+    NetworkPerformanceEventEventTypeEnum.networkPerformance;
 
 export interface NetworkPerformanceEventData extends CommonEventData {
     http_verb?: string;
@@ -786,8 +785,7 @@ export enum PromotionActionActionEnum {
     click = 'click',
 }
 export type PromotionActionAction =
-    | PromotionActionActionEnum.view
-    | PromotionActionActionEnum.click;
+    PromotionActionActionEnum.view | PromotionActionActionEnum.click;
 
 export interface PushMessageEvent {
     data?: PushMessageEventData;
@@ -800,7 +798,8 @@ export interface PushMessageEvent {
 export enum PushMessageEventEventTypeEnum {
     pushMessage = 'push_message',
 }
-export type PushMessageEventEventType = PushMessageEventEventTypeEnum.pushMessage;
+export type PushMessageEventEventType =
+    PushMessageEventEventTypeEnum.pushMessage;
 
 export interface PushMessageEventData extends CommonEventData {
     push_message_token: string;
@@ -871,7 +870,8 @@ export enum PushRegistrationEventEventTypeEnum {
     pushRegistration = 'push_registration',
 }
 
-export type PushRegistrationEventEventType = PushRegistrationEventEventTypeEnum.pushRegistration;
+export type PushRegistrationEventEventType =
+    PushRegistrationEventEventTypeEnum.pushRegistration;
 
 export interface PushRegistrationEventData extends CommonEventData {
     register: boolean;
@@ -925,7 +925,8 @@ export enum SessionStartEventEventTypeEnum {
     sessionStart = 'session_start',
 }
 
-export type SessionStartEventEventType = SessionStartEventEventTypeEnum.sessionStart;
+export type SessionStartEventEventType =
+    SessionStartEventEventTypeEnum.sessionStart;
 
 export interface SessionStartEventData extends CommonEventData {}
 
@@ -973,7 +974,8 @@ export enum UserAttributeChangeEventEventTypeEnum {
     userAttributeChange = 'user_attribute_change',
 }
 
-export type UserAttributeChangeEventEventType = UserAttributeChangeEventEventTypeEnum.userAttributeChange;
+export type UserAttributeChangeEventEventType =
+    UserAttributeChangeEventEventTypeEnum.userAttributeChange;
 
 export interface UserAttributeChangeEventData extends CommonEventData {
     user_attribute_name: string;
@@ -1002,7 +1004,8 @@ export enum UserIdentityChangeEventEventTypeEnum {
     userIdentityChange = 'user_identity_change',
 }
 
-export type UserIdentityChangeEventEventType = UserIdentityChangeEventEventTypeEnum.userIdentityChange;
+export type UserIdentityChangeEventEventType =
+    UserIdentityChangeEventEventTypeEnum.userIdentityChange;
 
 export interface UserIdentityChangeEventData extends CommonEventData {
     new: UserIdentity;

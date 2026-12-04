@@ -23,9 +23,6 @@ jobs:
             - name: Run NPM CI
               run: npm ci
 
-            - name: Run Lerna Bootstrap
-              run: npm run bootstrap
-
             - name: Lint with ESLint
               run: npm run lint
 
